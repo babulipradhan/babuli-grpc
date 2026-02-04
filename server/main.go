@@ -19,14 +19,14 @@ func (s *server) SayHello(ctx context.Context, in *pb.HelloRequest) (*pb.HelloRe
 }
 
 func main() {
-	lis, err := net.Listen("tcp", ":50051")
-	if err != nil {
-		log.Fatalf("failed to listen: %v", err)
+	listener, error := net.Listen("tcp", ":50051")
+	if error != nil {
+		log.Fatalf("failed to listen: %v", error)
 	}
 	grpcServer := grpc.NewServer()
 	pb.RegisterGreeterServer(grpcServer, &server{})
 	log.Println("Server listening on :50051")
-	if err := grpcServer.Serve(lis); err != nil {
-		log.Fatalf("failed to serve: %v", err)
+	if error := grpcServer.Serve(listener); error != nil {
+		log.Fatalf("failed to serve: %v", error)
 	}
 }
