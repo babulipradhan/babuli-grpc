@@ -3,5 +3,5 @@
 - go mod init github.com/babulipradhan/babuli-grpc
 - go mod tidy
 
-- go run .\server\main.go
+- go run .\server\.
 - go run .\client\main.go

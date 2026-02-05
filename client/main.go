@@ -22,7 +22,7 @@ func main() {
 	ctx, cancel := context.WithTimeout(context.Background(), time.Second)
 	defer cancel()
 
-	for i := 0; i < 20; i++ {
+	for i := range 20 {
 		go func(i int) {
 			message := "Babuli " + strconv.Itoa(i)
 			reply, error := client.SayHello(ctx, &pb.HelloRequest{Name: message})

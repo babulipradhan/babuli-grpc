@@ -5,7 +5,18 @@ package helloworld;
 option go_package = "github.com/babulipradhan/babuli-grpc/proto/hellopb;hellopb";
 
 service Greeter {
+  //Unary RPCs
   rpc SayHello (HelloRequest) returns (HelloReply);
+
+  //Server streaming RPC
+  rpc LotsOfReplies(HelloRequest) returns (stream HelloReply);
+
+  //Bidirectional streaming RPCs
+  rpc BidirectionalHello(stream HelloRequest) returns (stream HelloReply);
+
+  //Client streaming RPC
+  rpc LotsOfGreetings(stream HelloRequest) returns (HelloReply);
+  rpc SayHelloWithDeadline(HelloRequest) returns (HelloReply);
 }
 
 message HelloRequest {

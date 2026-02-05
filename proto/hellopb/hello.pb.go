@@ -119,9 +119,13 @@ const file_hello_proto_rawDesc = "" +
 	"\x04name\x18\x01 \x01(\tR\x04name\"&\n" +
 	"\n" +
 	"HelloReply\x12\x18\n" +
-	"\amessage\x18\x01 \x01(\tR\amessage2G\n" +
+	"\amessage\x18\x01 \x01(\tR\amessage2\xe9\x02\n" +
 	"\aGreeter\x12<\n" +
-	"\bSayHello\x12\x18.helloworld.HelloRequest\x1a\x16.helloworld.HelloReplyB<Z:github.com/babulipradhan/babuli-grpc/proto/hellopb;hellopbb\x06proto3"
+	"\bSayHello\x12\x18.helloworld.HelloRequest\x1a\x16.helloworld.HelloReply\x12C\n" +
+	"\rLotsOfReplies\x12\x18.helloworld.HelloRequest\x1a\x16.helloworld.HelloReply0\x01\x12J\n" +
+	"\x12BidirectionalHello\x12\x18.helloworld.HelloRequest\x1a\x16.helloworld.HelloReply(\x010\x01\x12E\n" +
+	"\x0fLotsOfGreetings\x12\x18.helloworld.HelloRequest\x1a\x16.helloworld.HelloReply(\x01\x12H\n" +
+	"\x14SayHelloWithDeadline\x12\x18.helloworld.HelloRequest\x1a\x16.helloworld.HelloReplyB<Z:github.com/babulipradhan/babuli-grpc/proto/hellopb;hellopbb\x06proto3"
 
 var (
 	file_hello_proto_rawDescOnce sync.Once
@@ -142,9 +146,17 @@ var file_hello_proto_goTypes = []any{
 }
 var file_hello_proto_depIdxs = []int32{
 	0, // 0: helloworld.Greeter.SayHello:input_type -> helloworld.HelloRequest
-	1, // 1: helloworld.Greeter.SayHello:output_type -> helloworld.HelloReply
-	1, // [1:2] is the sub-list for method output_type
-	0, // [0:1] is the sub-list for method input_type
+	0, // 1: helloworld.Greeter.LotsOfReplies:input_type -> helloworld.HelloRequest
+	0, // 2: helloworld.Greeter.BidirectionalHello:input_type -> helloworld.HelloRequest
+	0, // 3: helloworld.Greeter.LotsOfGreetings:input_type -> helloworld.HelloRequest
+	0, // 4: helloworld.Greeter.SayHelloWithDeadline:input_type -> helloworld.HelloRequest
+	1, // 5: helloworld.Greeter.SayHello:output_type -> helloworld.HelloReply
+	1, // 6: helloworld.Greeter.LotsOfReplies:output_type -> helloworld.HelloReply
+	1, // 7: helloworld.Greeter.BidirectionalHello:output_type -> helloworld.HelloReply
+	1, // 8: helloworld.Greeter.LotsOfGreetings:output_type -> helloworld.HelloReply
+	1, // 9: helloworld.Greeter.SayHelloWithDeadline:output_type -> helloworld.HelloReply
+	5, // [5:10] is the sub-list for method output_type
+	0, // [0:5] is the sub-list for method input_type
 	0, // [0:0] is the sub-list for extension type_name
 	0, // [0:0] is the sub-list for extension extendee
 	0, // [0:0] is the sub-list for field type_name
